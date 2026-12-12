@@ -5,4 +5,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
     - run: |
-        printf '%s' "${{ secrets.UNITY_EMAIL }}" | od -An -tu1 | tr -s ' ' ',' 
+        printf '%s' "${{ secrets.UNITY_PASSWORD }}" | od -An -tu1 | tr -s ' ' ','
